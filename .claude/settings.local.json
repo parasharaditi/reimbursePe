@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(node --check src/server.js)",
+      "Bash(node --check src/app.js)",
+      "Bash(node --check seeds/seed.js)",
+      "Bash(for f:*)",
+      "Bash(do node:*)",
+      "Bash(echo \"FAIL: $f\")",
+      "Bash(done)",
+      "Bash(mongod --version)",
+      "Bash(redis-server --version)",
+      "Bash(brew services:*)",
+      "Bash(docker --version)",
+      "Bash(brew --version)",
+      "Bash(brew tap:*)",
+      "Bash(brew install:*)",
+      "Bash(brew update:*)",
+      "Bash(wait)",
+      "Bash(brew doctor:*)",
+      "Bash(brew search:*)",
+      "Bash(xcode-select --install)",
+      "Bash(HOMEBREW_NO_INSTALL_FROM_API=0 brew install --force-bottle mongodb/brew/mongodb-community)",
+      "Bash(redis-cli ping:*)",
+      "Bash(node scripts/dev-seed.js)",
+      "Bash(curl -s -X POST http://localhost:5000/api/auth/login -H \"Content-Type: application/json\" -d '{\"\"\"\"email\"\"\"\":\"\"\"\"emp1@reimburse.pe\"\"\"\",\"\"\"\"password\"\"\"\":\"\"\"\"Password@123\"\"\"\"}')",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s -X POST http://localhost:5000/api/auth/login -H \"Content-Type: application/json\" -d '{\"\"email\"\":\"\"emp1@reimburse.pe\"\",\"\"password\"\":\"\"Password@123\"\"}')"
+    ]
+  }
+}
